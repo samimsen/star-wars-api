@@ -1,4 +1,4 @@
-# ⭐ Star Wars Starships
+# ⭐ Star Wars Starships - [Canlı Link](https://samimsen-star-wars.netlify.app)
 
 Bu proje, [Star Wars API (SWAPI)](https://swapi.dev/) kullanılarak yıldız gemilerini listeleyen, arama yapılabilen ve her geminin detay sayfasına gidilebilen bir React uygulamasıdır.
 
