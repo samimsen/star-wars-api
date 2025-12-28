@@ -1,0 +1,37 @@
+.back-btn {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #4f8cff;
+  cursor: pointer;
+  background: transparent;
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.back-btn:hover {
+  background-color: #4f8cff;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.detail-page {
+  border-radius: 12px;
+  border: 1px solid #272b3b;
+  padding: 1.5rem;
+  background: radial-gradient(circle at top left, #1f2b40, #070812);
+}
+
+.detail-title {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.7rem;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #b4c4ff;
+}
